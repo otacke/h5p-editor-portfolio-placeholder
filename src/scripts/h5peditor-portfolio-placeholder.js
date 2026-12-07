@@ -4,7 +4,9 @@ import PortfolioPlaceholderPreview from '@components/preview/h5peditor-portfolio
 import Dictionary from '@services/dictionary.js';
 import Util from '@services/util.js';
 import {
-  findParentLibrary, findInstance, findField,
+  findParentLibrary,
+  findInstance,
+  findField,
 } from '@services/util-h5p.js';
 
 /** @constant {number} DARKEN_FACTOR Darkening factor for colors */

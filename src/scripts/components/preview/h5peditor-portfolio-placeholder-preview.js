@@ -320,8 +320,8 @@ export default class PortfolioPlaceholderPreview {
       { params: this.params.params[placeholderId]?.content } :
       { params: {
         library: 'H5P.notset 1.0',
-        metadata: { title: '-' } },
-      };
+        metadata: { title: '-' },
+      }};
 
     this.formManager.openForm(libraryField, form, null, title);
 
