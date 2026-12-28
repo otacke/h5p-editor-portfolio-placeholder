@@ -305,7 +305,7 @@ export default class PortfolioPlaceholder {
         .querySelector('.field-name-extraTitle .h5peditor-label');
 
       if (titleField) {
-        titleField.innerHTML = this.dictionary.get('l10n.placeholderTitle');
+        titleField.innerText = this.dictionary.get('l10n.placeholderTitle');
       }
 
       const titleInput = editorContainer
